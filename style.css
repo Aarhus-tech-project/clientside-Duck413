@@ -1,0 +1,98 @@
+    * {
+      color: rgba(255, 255, 255, 0.800);
+      background-color: hsl(0, 55%, 28%);
+      box-sizing: border-box;
+      padding: 0;
+      margin: 10px;
+    }
+
+    h1 {
+      font-family: 'Lucida Bright';
+      font-size: 40px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-align: center;
+      background-color: hsl(0, 55%, 15%)
+    }
+
+    h2{
+      text-align: center;
+      font-family: 'Lucida Bright';
+      font-size: 30px;
+      margin-top: 60px;
+      width: 300px;
+      background-color: hsl(0, 55%, 15%)
+    }
+
+    h3{
+      font-family: 'Lucida Bright';
+      font-size: 22px;
+      font-weight: bold;
+      padding-top: 20px;
+    }
+
+    p, .experience{
+      font-family: 'Helvetica';
+      font-size: 18px;
+      width: 80%;
+    }
+
+    li, a{
+      font-family: 'Helvetica';
+    }
+
+    table {
+      font-family: 'Helvetica';
+      font-size: 18px;
+      width: 80%; 
+    }
+
+    td {
+      border: solid rgb(119, 119, 121);
+      padding: 10px;
+    }
+
+    .navigation {
+      font-family: 'Lucida Bright';
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .go-back {
+      margin: 10px;
+    }
+
+    .shortcuts {
+      width: 250px;
+      padding-left: 50px;
+    }
+
+    .opening {
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .center {
+      width: 99%;
+      text-align: center;
+    }
+
+    .menu {
+      width: 350px;
+      border: solid black
+    }
+
+    .back-to-top {
+      margin: 10px;
+      padding-top: 30px;
+    }
+
+    #contactinfo{
+      padding-left: 50px;
+    }
+
+    #text {
+      width: 430px;
+      padding-top: 50px;
+    }
